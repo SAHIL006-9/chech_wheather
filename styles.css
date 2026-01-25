@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #75efe5;
+}
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 50px;
+    background-color: rgba(253, 253, 22, 0.5);
+    border-radius: 50px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    margin-top: 100px;
+}
+h1 {
+    font-size: 50px;
+}
+input[type="text"] {
+    width: 50%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #000000;
+    border-radius: 10px;
+}
+button {
+    background-color: #367a9c;
+    color: #000000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.weather-info {
+    margin-top: 40px;
+}
+body {
+.earth-container {
+    margin: -20 auto;
+       
+}}
+.earth {
+    width: 800px;
+    height: 800px;
+    animation: rotate 10s infinite linear;
+}
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
