@@ -2,62 +2,59 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Weather App</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Check Weather in Your City</h1>
 
-        <div class="controls">
-            <input type="text" id="locationInput" placeholder="Enter a city" aria-label="City name">
-            <button id="searchButton">Search</button>
-            <button id="locationButton" class="secondary">Use My Location</button>
-        </div>
+<div class="container">
+    <h1>Check Weather in Your City</h1>
 
-        <div class="toolbar">
-            <div class="unit-toggle" role="group" aria-label="Temperature unit toggle">
-                <button id="unitC" class="active">°C</button>
-                <button id="unitF">°F</button>
-            </div>
-            <button id="themeButton" class="secondary">Toggle Theme</button>
-        </div>
-
-        <p id="loading" class="loading hidden">Loading weather data...</p>
-        <p id="errorMessage" class="error hidden" role="alert"></p>
-        <p id="securityNote" class="security-note hidden"></p>
-
-        <section class="weather-info" aria-live="polite">
-            <h2 id="location"></h2>
-            <div class="current-row">
-                <img id="weatherIcon" alt="Weather icon" class="weather-icon hidden">
-                <p id="temperature"></p>
-            </div>
-            <p id="description"></p>
-
-            <div class="metrics">
-                <p><strong>Feels like:</strong> <span id="feelsLike">-</span></p>
-                <p><strong>Humidity:</strong> <span id="humidity">-</span></p>
-                <p><strong>Wind:</strong> <span id="wind">-</span></p>
-            </div>
-        </section>
-
-        <section class="forecast-section">
-            <h3>5-Day Forecast</h3>
-            <div id="forecastContainer" class="forecast-grid"></div>
-        </section>
-
-        <section class="history-section">
-            <h3>Recent Searches</h3>
-            <div id="historyContainer" class="history-list"></div>
-        </section>
-
-        <div class="earth-container">
-            <img src="316503704_11383065.png" alt="Rotating Earth" class="earth">
-        </div>
+    <div class="controls">
+        <input type="text" id="locationInput" placeholder="Enter city name">
+        <button id="searchButton">Search</button>
+        <button id="locationButton" class="secondary">Use My Location</button>
     </div>
 
-    <script src="script.js"></script>
+    <div class="toolbar">
+        <div class="unit-toggle">
+            <button id="unitC" class="active">°C</button>
+            <button id="unitF">°F</button>
+        </div>
+        <button id="themeButton" class="secondary">Toggle Theme</button>
+    </div>
+
+    <p id="loading" class="hidden">Loading...</p>
+    <p id="errorMessage" class="error hidden"></p>
+    <p id="securityNote" class="security-note hidden"></p>
+
+    <section class="weather-info">
+        <h2 id="location"></h2>
+        <div class="current-row">
+            <img id="weatherIcon" class="weather-icon hidden">
+            <p id="temperature"></p>
+        </div>
+        <p id="description"></p>
+
+        <div class="metrics">
+            <p><strong>Feels like:</strong> <span id="feelsLike">-</span></p>
+            <p><strong>Humidity:</strong> <span id="humidity">-</span></p>
+            <p><strong>Wind:</strong> <span id="wind">-</span></p>
+        </div>
+    </section>
+
+    <section>
+        <h3>5-Day Forecast</h3>
+        <div id="forecastContainer" class="forecast-grid"></div>
+    </section>
+
+    <section>
+        <h3>Recent Searches</h3>
+        <div id="historyContainer" class="history-list"></div>
+    </section>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>

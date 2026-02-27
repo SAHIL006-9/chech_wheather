@@ -1,0 +1,92 @@
+:root {
+    --bg: #a8e6ff;
+    --card-bg: rgba(255,255,255,0.9);
+    --text: #111;
+    --primary: #367a9c;
+    --secondary: #5b637a;
+    --error: #8b0000;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 24px;
+    text-align: center;
+    background: var(--card-bg);
+    border-radius: 20px;
+}
+
+.controls, .toolbar {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #000;
+}
+
+button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: var(--primary);
+    color: #fff;
+}
+
+button.secondary {
+    background: var(--secondary);
+}
+
+.unit-toggle button {
+    background: #95b7ca;
+    color: #000;
+}
+
+.unit-toggle .active {
+    background: #173d52;
+    color: #fff;
+}
+
+.hidden {
+    display: none;
+}
+
+.error {
+    color: var(--error);
+    font-weight: bold;
+}
+
+.weather-icon {
+    width: 60px;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    margin-top: 10px;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+}
+
+.forecast-card {
+    background: rgba(255,255,255,0.7);
+    padding: 8px;
+    border-radius: 10px;
+}
