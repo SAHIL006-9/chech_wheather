@@ -8,7 +8,7 @@ const STORAGE_KEYS = {
 };
 
 let currentUnit = localStorage.getItem(STORAGE_KEYS.unit) || "metric";
-let apiKey = "2e53fa9d13d28f38ed8325d146e8abdb";
+let apiKey = "your weather API paste here ";
 
 const locationInput = document.getElementById("locationInput");
 const searchButton = document.getElementById("searchButton");
